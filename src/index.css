@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+  body {
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+@layer components {
+  .card {
+    @apply bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition;
+  }
+}
