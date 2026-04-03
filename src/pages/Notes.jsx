@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 
-const API = "http://localhost:3001/notes";
+const API = "http://localhost:3002/notes";
 
 export default function Notes() {
   const [notes, setNotes] = useState([]);
